@@ -1,0 +1,68 @@
+:root{
+  --blue:#1553e6; --navy:#0b1f66; --yellow:#ffd21f; --sky:#dfe8ff;
+  --page:#ffffff; --tint:#f3f6ff; --muted:#44507a; --line:#d5def7;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{overflow-x:hidden}
+body{background:var(--page);color:var(--navy);font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.6;padding-bottom:84px}
+a{color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+
+/* Hero */
+.hero{background:var(--blue);color:#fff;padding:44px 0 52px;border-bottom:8px solid var(--yellow)}
+.hero-grid{display:grid;gap:24px;align-items:center}
+.brand{color:#c9d8ff;font-weight:600;margin-bottom:10px}
+h1{font-family:"Arial Black","Segoe UI Black",Impact,sans-serif;font-size:clamp(2.3rem,10vw,3.8rem);line-height:1.04;letter-spacing:-.02em}
+.lead{max-width:46ch;margin:16px 0 4px;font-size:1.08rem;color:#e6edff}
+.art{width:100%;max-width:340px;height:auto;justify-self:center}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-block;padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none}
+.btn.yellow{background:var(--yellow);color:var(--navy)}
+.btn.yellow:hover{background:#ffe066}
+.btn.ghost{border:2px solid #c9d8ff;color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.14)}
+.btn:focus-visible,.contact:focus-visible,.sticky:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+@media (min-width:700px){.hero-grid{grid-template-columns:1.2fr 1fr}}
+
+/* Sections */
+section{padding:40px 0}
+.tint{background:var(--tint);margin:0 -20px;padding-left:20px;padding-right:20px}
+@media (min-width:800px){.tint{margin:0 calc((100% - 100vw)/2);padding-left:calc((100vw - 100%)/2);padding-right:calc((100vw - 100%)/2)}}
+h2{font-size:1.5rem;margin-bottom:18px}
+.note{margin-top:16px;color:var(--muted);max-width:60ch}
+
+.cards{display:grid;gap:12px}
+.cards.three{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:var(--tint);border:2px solid var(--line);border-radius:14px;padding:18px}
+.card b{display:block;margin:8px 0 4px;font-size:1.05rem}
+.card p{color:var(--muted);font-size:.95rem}
+.ico{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--yellow);font-size:1.4rem}
+
+.cards.items{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.item{background:#fff;border:2px solid var(--blue);border-radius:14px;padding:16px;text-align:center;font-weight:700}
+.item .em{display:block;font-size:2rem;margin-bottom:6px}
+
+.steps{list-style:none;counter-reset:s;display:grid;gap:16px}
+.steps li{counter-increment:s;position:relative;padding-left:54px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:800}
+.steps b{display:block}
+.steps span{color:var(--muted)}
+
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.chips li{background:var(--blue);color:#fff;padding:8px 18px;border-radius:999px;font-weight:700}
+.chips li:nth-child(even){background:var(--yellow);color:var(--navy)}
+
+.contacts{display:grid;gap:12px}
+.contact{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 20px;border-radius:14px;text-decoration:none;color:#fff;font-size:1.05rem}
+.contact.wa{background:#1f9d55}
+.contact.ig{background:var(--navy)}
+.contact span{opacity:.9}
+.contact:hover{filter:brightness(1.1)}
+
+footer{padding:12px 0 32px;color:var(--muted);font-size:.9rem}
+
+/* Tombol WA menempel di bawah */
+.sticky{position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px));max-width:520px;margin:0 auto;text-align:center;background:var(--yellow);color:var(--navy);border:2px solid var(--navy);border-radius:14px;padding:14px;font-weight:800;text-decoration:none;box-shadow:0 6px 18px rgba(11,31,102,.28);z-index:10}
+.sticky:hover{background:#ffe066}
+@media (prefers-reduced-motion:no-preference){.btn,.contact,.sticky{transition:background .15s,filter .15s}}

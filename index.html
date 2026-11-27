@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1553e6">
+<title>Titipkuy Supply – Jasa Titip Bumijawa, Bojong & Lebaksiu</title>
+<meta name="description" content="Jasa titip (jastip) untuk Bumijawa, Bojong, Lebaksiu dan sekitarnya. Pesan lewat WhatsApp atau Instagram.">
+<meta property="og:title" content="Titipkuy Supply – Jasa Titip">
+<meta property="og:description" content="Mau beli apa? Titip aja. Melayani Bumijawa, Bojong, Lebaksiu, dan sekitarnya.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="brand">titipkuy.supply</p>
+      <h1>Mau beli apa?<br>Titip aja.</h1>
+      <p class="lead">Jasa titip untuk Bumijawa, Bojong, Lebaksiu, dan sekitarnya. Kamu tinggal chat, barangnya kami carikan dan antar.</p>
+      <div class="cta">
+        <a class="btn yellow" id="wa-main" target="_blank" rel="noopener">Pesan lewat WhatsApp</a>
+        <a class="btn ghost" id="ig-main" target="_blank" rel="noopener">Lihat Instagram</a>
+      </div>
+    </div>
+
+    <svg class="art" viewBox="0 0 320 300" role="img" aria-label="Paket diantar melewati Bumijawa, Bojong, dan Lebaksiu">
+      <path d="M40 250 C 40 170, 150 200, 160 140 S 120 60, 250 50" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-dasharray="2 11" stroke-linecap="round"/>
+      <g stroke="#0b1f66" stroke-width="3">
+        <circle cx="40" cy="250" r="13" fill="#ffd21f"/>
+        <circle cx="160" cy="140" r="13" fill="#ffd21f"/>
+        <circle cx="250" cy="50" r="13" fill="#ffd21f"/>
+      </g>
+      <g font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">
+        <text x="62" y="278">Bumijawa</text>
+        <text x="180" y="168">Bojong</text>
+        <text x="190" y="30">Lebaksiu</text>
+      </g>
+      <g transform="translate(205 195)">
+        <rect width="86" height="68" rx="6" fill="#ffd21f" stroke="#0b1f66" stroke-width="3"/>
+        <rect x="34" width="18" height="68" fill="#0b1f66" opacity=".85"/>
+        <rect y="22" width="86" height="12" fill="#ffffff" opacity=".35"/>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2>Kenapa titip ke kami</h2>
+    <div class="cards three">
+      <div class="card"><span class="ico">💬</span><b>Tinggal chat</b><p>Tidak perlu keluar rumah. Kirim pesan, sisanya kami urus.</p></div>
+      <div class="card"><span class="ico">🛵</span><b>Diantar ke alamat</b><p>Barang dibelikan lalu diantar sampai tujuan.</p></div>
+      <div class="card"><span class="ico">🧾</span><b>Harga jelas</b><p>Harga barang dan ongkos titip dikabari dulu sebelum dibeli.</p></div>
+    </div>
+  </section>
+
+  <section class="tint">
+    <h2>Bisa titip apa saja?</h2>
+    <div class="cards items" id="barang"></div>
+    <p class="note" id="catatan"></p>
+  </section>
+
+  <section>
+    <h2>Cara order</h2>
+    <ol class="steps">
+      <li><b>Chat kami</b><span>Lewat WhatsApp atau DM Instagram.</span></li>
+      <li><b>Sebutkan barangnya</b><span>Nama barang, jumlah, tempat belinya kalau ada, dan alamat antar.</span></li>
+      <li><b>Konfirmasi harga</b><span>Kami kabari total harga barang dan ongkos titip.</span></li>
+      <li><b>Barang diantar</b><span>Barang dibelikan lalu diantar ke alamatmu.</span></li>
+    </ol>
+  </section>
+
+  <section class="tint">
+    <h2>Wilayah layanan</h2>
+    <ul class="chips" id="wilayah"></ul>
+    <p class="note">Wilayah lain di sekitarnya bisa ditanyakan dulu lewat chat.</p>
+  </section>
+
+  <section>
+    <h2>Hubungi kami</h2>
+    <div class="contacts">
+      <a class="contact wa" id="c-wa" target="_blank" rel="noopener"><b>WhatsApp</b><span id="wa-text"></span></a>
+      <a class="contact ig" id="c-ig" target="_blank" rel="noopener"><b>Instagram</b><span id="ig-text"></span></a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© <span id="tahun"></span> Titipkuy Supply</div>
+</footer>
+
+<a class="sticky" id="wa-sticky" target="_blank" rel="noopener">Titip sekarang lewat WhatsApp</a>
+
+<script src="js/script.js"></script>
+</body>
+</html>
